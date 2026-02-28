@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shawon Kumar Singha | Portfolio</title>
+
+  <meta name="description" content="Professional portfolio of Shawon Kumar Singha, Computer Science Graduate and Researcher." />
+  <meta name="author" content="Shawon Kumar Singha" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<button id="scrollTopBtn" class="scroll-top">
+  ↑
+</button>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="brand">
+      <span class="brand-name">Shawon</span>
+      <img src="images/profile.png" alt="Shawon Kumar Singha" class="brand-pic" />
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <section class="hero">
+  <img src="images/profile.png" alt="Shawon Kumar Singha" class="profile-pic" />
+
+  <h2>Hi, I'm Shawon Kumar Singha</h2>
+  <p>Computer Science Graduate | Machine Learning Enthusiast</p>
+
+  <div class="hero-buttons">
+    <button class="btn-primary" onclick="scrollToContact()">Get in Touch</button>
+    <button class="btn-secondary" onclick="scrollToAbout()">Learn More</button>
+  </div>
+
+  <div class="social-links">
+
+  <!-- GitHub -->
+  <a href="https://github.com/Shawon-Singha"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="GitHub">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/shawon-kumar-singha-3607943a8/"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="LinkedIn">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:shawonkumarsingha.cse@gmail.com"
+     aria-label="Email">
+    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+  </a>
+
+  <!-- Resume -->
+  <a href="files/Shawon_Resume.pdf"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Resume">
+    <img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="Resume">
+  </a>
+
+  <!-- Codeforces -->
+  <a href="https://codeforces.com/profile/Shawon-Singha"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Codeforces">
+    <img src="https://sta.codeforces.com/s/0/favicon-32x32.png" alt="Codeforces">
+  </a>
+
+</div>
+
+</section>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-grid">
+  <!-- LEFT -->
+  <div class="about-left">
+    <h2>About Me</h2>
+    <p>
+       I am a Computer Science graduate with strong academic grounding in Machine Learning, Deep Learning,
+       and Software Engineering. My research interests include intelligent systems, medical image analysis, 
+       and data-driven modeling. I am deeply motivated by teaching,research exploration, and developing real-world 
+       computational solutions that integrate theory with practice.
+    </p>
+  </div>
+
+  <!-- RIGHT (2×2 GRID) -->
+  <div class="about-right-grid">
+    <div class="about-card">
+      <h3>Academic Excellence</h3>
+      <p>Strong foundation in Computer Science fundamentals and research-driven learning.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>Research Focus</h3>
+      <p>Machine Learning, Deep Learning, and medical image analysis.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>Programming</h3>
+      <p>Java, Python, JavaScript, HTML, CSS with hands-on project experience.</p>
+    </div>
+
+    <div class="about-card">
+      <h3>Professional Growth</h3>
+      <p>Continuously improving through research, projects, and competitive programming.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Education -->
+<section id="education" class="section education-bg">
+  <h2>Education</h2>
+
+  <div class="education-grid">
+    <!-- SSC -->
+    <div class="edu-card edu-ssc">
+      <img src="icons/school.svg" alt="SSC" class="edu-logo">
+      <h3>SSC</h3>
+      <p class="edu-year">2018</p>
+      <p class="edu-exam">Secondary School Certificate</p>
+      <p class="edu-inst">Laxmipur Bazar Secondary School</p>
+      <p class="edu-meta">Science | GPA: 4.72</p>
+    </div>
+
+    <!-- HSC -->
+    <div class="edu-card edu-hsc">
+      <img src="icons/college.svg" alt="HSC" class="edu-logo">
+      <h3>HSC</h3>
+      <p class="edu-year">2020</p>
+      <p class="edu-exam">Higher Secondary Certificate</p>
+      <p class="edu-inst">Biharilal Shikder Govt. College</p>
+      <p class="edu-meta">Science | GPA: 5.00</p>
+    </div>
+
+    <!-- BSc -->
+    <div class="edu-card edu-bsc">
+      <img src="icons/university.svg" alt="BSc" class="edu-logo">
+      <h3>BSc</h3>
+      <p class="edu-year">2022 – 2025</p>
+      <p class="edu-exam">Bachelor of Computer Science</p>
+      <p class="edu-inst">Daffodil International University</p>
+      <p class="edu-meta">CSE | CGPA: 3.73</p>
+    </div>
+
+    <!-- MSc -->
+    <!-- <div class="edu-card edu-msc">
+      <img src="icons/university.svg" alt="MSc" class="edu-logo">
+      <h3>MSc</h3>
+      <p class="edu-year">2026 – Present</p>
+      <p class="edu-exam">Master of Computer Science</p>
+      <p class="edu-inst">XYZ University</p>
+      <p class="edu-meta">CSE | Ongoing</p>
+    </div> -->
+  </div>
+</section>
+
+
+
+  <!-- SKILLS -->
+  <section id="skills" class="section skills-section">
+  <h2 class="section-title">Skills & Expertise</h2>
+  <p class="section-subtitle">
+    A comprehensive skill set developed through years of research,
+    academic training, and professional development.
+  </p>
+
+  <div class="skills-grid">
+
+    <!-- Academic & Research -->
+    <div class="skill-card">
+      <h3>Academic & Research</h3>
+
+      <div class="skill">
+        <span>Research Methodology</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+
+      <div class="skill">
+        <span>Technical Writing</span>
+        <span>85%</span>
+      </div>
+      <div class="progress"><div style="width:85%"></div></div>
+
+      <div class="skill">
+        <span>Project Management</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <!-- Programming -->
+    <div class="skill-card">
+      <h3>Programming Languages</h3>
+
+      <div class="skill">
+        <span>Python</span>
+        <span>84%</span>
+      </div>
+      <div class="progress"><div style="width:84%"></div></div>
+
+      <div class="skill">
+        <span>Java</span>
+        <span>92%</span>
+      </div>
+      <div class="progress"><div style="width:92%"></div></div>
+
+      <div class="skill">
+        <span>C++</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <!-- Web & Database -->
+    <div class="skill-card">
+      <h3>Web & Database</h3>
+
+      <div class="skill">
+        <span>HTML</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+
+      <div class="skill">
+        <span>CSS</span>
+        <span>85%</span>
+      </div>
+      <div class="progress"><div style="width:85%"></div></div>
+
+      <div class="skill">
+        <span>MySQL</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+
+      <div class="skill">
+        <span>SpringBoot</span>
+        <span>90%</span>
+      </div>
+      <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <!-- Tools -->
+    <div class="skill-card">
+      <h3>Tools & Management</h3>
+
+      <div class="skill">
+        <span>Git</span>
+        <span>70%</span>
+      </div>
+      <div class="progress"><div style="width:70%"></div></div>
+
+      <div class="skill">
+        <span>GitHub</span>
+        <span>85%</span>
+      </div>
+      <div class="progress"><div style="width:85%"></div></div>
+
+      <div class="skill">
+        <span>Figma</span>
+        <span>85%</span>
+      </div>
+      <div class="progress"><div style="width:80%"></div></div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="projects">
+
+    <!-- Brain Tumor Detection -->
+    <div class="card">
+      <h3>Brain Tumor Detection System</h3>
+      <p><strong>Tech:</strong> Python, CNN, Deep Learning</p>
+      <p>
+        Developed a medical image classification system using Convolutional Neural Networks 
+        to detect and classify brain tumors from MRI images with high accuracy.
+      </p>
+      <a href="https://github.com/yourusername/brain-tumor-detection" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+    <!-- Smart Waste Management -->
+    <div class="card">
+      <h3>Smart Waste Management System</h3>
+      <p><strong>Tech:</strong> IoT, Machine Learning</p>
+      <p>
+        Designed an intelligent waste monitoring system using sensors and ML algorithms 
+        to optimize waste collection and improve urban sanitation.
+      </p>
+      <a href="https://github.com/yourusername/smart-waste-management" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+    <!-- Banking Management System -->
+    <div class="card">
+      <h3>Banking Management System</h3>
+      <p><strong>Tech:</strong> Ubuntu, HTML, CSS, JavaScript (Local Storage)</p>
+      <p>
+        Built a web-based banking application running on Ubuntu that manages 
+        account creation, deposits, withdrawals, and transaction history 
+        using browser local storage.
+      </p>
+      <a href="https://github.com/Shawon-Singha/Banking-Management-System-in-Linux.git" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+    <!-- Student Management System -->
+    <div class="card">
+      <h3>University Management System</h3>
+      <p><strong>Tech:</strong> Java</p>
+      <p>
+        Developed a Java-based system to manage student records including 
+        registration, grade tracking, and CRUD database operations.
+      </p>
+      <a href="https://github.com/Shawon-Singha/University-Management-System.git" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+    <!-- Grocery Management System -->
+    <div class="card">
+      <h3>Grocery Management System</h3>
+      <p><strong>Tech:</strong> Python, MySQL</p>
+      <p>
+        Designed a database-driven grocery store management application 
+        for inventory control, billing, and customer data management 
+        using MySQL integration.
+      </p>
+      <a href="https://github.com/yourusername/grocery-management-system" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+    <!-- Fire Alarm System -->
+    <div class="card">
+      <h3>Fire Alarm System (IoT)</h3>
+      <p><strong>Tech:</strong> IoT, C++</p>
+      <p>
+        Implemented a real-time fire detection system using IoT sensors 
+        programmed in C++ to monitor temperature and smoke levels 
+        and trigger alerts automatically.
+      </p>
+      <a href="https://github.com/yourusername/fire-alarm-iot" 
+         target="_blank" 
+         class="project-btn">
+         View on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" class="section interests-section">
+
+  <h2 class="section-title">Interests</h2>
+  <p class="section-subtitle">
+    A glimpse into my research passions and personal interests that drive curiosity and innovation.
+  </p>
+
+  <!-- Research Interest -->
+  <h3 class="interest-heading">Research Interests</h3>
+
+  <div class="interest-grid">
+
+    <div class="interest-card">
+      <h4>Artificial Intelligence & Machine Learning</h4>
+      <p>
+        Exploring deep learning architectures, neural networks, 
+        and computer vision techniques for solving real-world problems.
+      </p>
+      <div class="tags">
+        <span>Deep Learning</span>
+        <span>Neural Networks</span>
+        <span>Computer Vision</span>
+        <span>NLP</span>
+      </div>
+    </div>
+
+    <div class="interest-card">
+      <h4>Internet of Things (IoT)</h4>
+      <p>
+        Developing smart connected systems integrating sensors, 
+        automation, and data-driven monitoring solutions.
+      </p>
+      <div class="tags">
+        <span>Smart Systems</span>
+        <span>Sensors</span>
+        <span>Automation</span>
+      </div>
+    </div>
+
+    <div class="interest-card">
+      <h4>Data Science & Analytics</h4>
+      <p>
+        Analyzing large datasets to extract meaningful insights 
+        using statistical modeling and visualization techniques.
+      </p>
+      <div class="tags">
+        <span>Big Data</span>
+        <span>Data Mining</span>
+        <span>Statistical Analysis</span>
+        <span>Visualization</span>
+      </div>
+    </div>
+
+  </div>
+
+<!-- Hobbies -->
+<h3 class="interest-heading">Hobbies</h3>
+
+<div class="interest-grid">
+
+  <!-- Reading & Research -->
+  <div class="interest-card">
+    <h4>Reading & Research Exploration</h4>
+    <p>
+      Reading academic papers, technology blogs, and exploring 
+      emerging innovations in AI and computing.
+    </p>
+
+    <a href="https://docs.google.com/spreadsheets/d/1VHIAJQjrXVW--nzV_1hmfNKucogbZ9i2zSpbxYiHU1c/edit?usp=sharing"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="interest-btn">
+       View Research Tracker
+    </a>
+  </div>
+
+  <!-- Photography -->
+  <div class="interest-card">
+    <h4>Photography</h4>
+    <p>
+      Capturing creative perspectives and exploring visual storytelling.
+    </p>
+
+    <a href="https://www.flickr.com/photos/204283487@N07/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="interest-btn">
+       Visit Gallery
+    </a>
+  </div>
+
+  <!-- Music -->
+  <div class="interest-card">
+    <h4>Music & Creative Thinking</h4>
+    <p>
+      Listening to diverse genres that enhance focus, creativity,
+      and reflective thinking.
+    </p>
+  </div>
+
+</div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section bg-dark">
+    <h2>Contact</h2>
+    <p>Email: shawonkumarsingha.cse@gmail.com</p>
+    <p>Phone: 01307069672</p>
+  </section>
+
+
+  <footer>
+    <p>© 2026 Shawon Kumar Singha</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
